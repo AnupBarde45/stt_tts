@@ -1,0 +1,9 @@
+# Add your virtualenv folder to .gitignore
+notepad .gitignore   # add a line: tts-venv-final/
+# (save & close Notepad)
+
+# Stop tracking that folder (removes from index only)
+git rm -r --cached tts-venv-final/venv/
+git rm -r --cached 
+git commit -m "Remove virtualenv from tracking"
+tts-venv-final/
