@@ -1,0 +1,11 @@
+import whisper
+
+# Load the base model (small, medium, or large available too)
+model = whisper.load_model("base")
+
+# Transcribe your audio file
+result = model.transcribe("Nutrients.mp3")
+
+# Print the recognized text
+print("Transcribed Text:")
+print(result["text"])
